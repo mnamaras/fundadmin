@@ -1,0 +1,103 @@
+old_name,new_name,category,deal_year,funds,firms,pct_of_leaving_firms,source
+CITI,SS & C,confirmed merger,2016,573,98,49,https://www.sec.gov/Archives/edgar/data/0001402436/000156459018003827/Financial_Report.xlsx
+GLOBEOP,SS & C,confirmed merger,2012,309,65,77,https://www.sec.gov/Archives/edgar/data/1402436/000119312526147641/2025_ars.pdf
+CONIFER,SS & C,confirmed merger,2016,156,43,80,https://www.sec.gov/Archives/edgar/data/1402436/000119312526147641/2025_ars.pdf
+WELLS FARGO,SS & C,confirmed merger,2016,58,24,45,https://www.sec.gov/Archives/edgar/data/0001402436/000156459017002806/Financial_Report.xlsx
+ALPS,SS & C,confirmed merger,2018,109,37,43,https://www.sec.gov/Archives/edgar/data/1402436/000119312526147641/2025_ars.pdf
+COMMONWEALTH FUND SERVICES,SS & C,confirmed merger,2017,5,1,100,https://www.sec.gov/Archives/edgar/data/0001402436/000156459018003827/Financial_Report.xlsx
+GOLDMAN SACHS,INTERNATIONAL FUND SERVICES,confirmed merger,2012,156,47,49,https://www.sec.gov/Archives/edgar/data/0000093751/000009375112000098/form8-kprojectscootercompl.htm
+GOLDMAN SACHS,STATE STREET,confirmed merger,2012,76,30,31,https://www.sec.gov/Archives/edgar/data/0000093751/000009375112000098/form8-kprojectscootercompl.htm
+GOLDMAN SACHS,IFS,confirmed merger,2012,15,8,8,https://www.sec.gov/Archives/edgar/data/0000093751/000009375112000098/form8-kprojectscootercompl.htm
+KAUFMAN ROSSIN,ALPS,confirmed merger,2016,155,44,85,https://prnewswire.com/news-releases/alps-announces-completion-of-kaufman-rossin-fund-services-acquisition-300225496.html
+BLUE RIVER PARTNERS,IQ-EQ,confirmed merger,2020,148,42,75,https://www.caymancompass.com/2020/02/21/business-in-brief-178/
+AUGENTIUS,IQ-EQ,confirmed merger,,47,11,100,https://www.privatebankerinternational.com/news/iq-eq-blue-river-partners/
+JGM FUND ADMINISTRATION,IQ-EQ,confirmed merger,2022,42,6,86,https://www.privateequitywire.co.uk/iq-eq-acquires-jgm-fund-services/
+CORTLAND,ALTER DOMUS,confirmed merger,2018,119,35,64,https://businesswire.com/news/home/20180327005141/en/Alter-Domus-Completes-Acquisition-Cortland-Capital-Market
+STRATA FUND SERVICES,ALTER DOMUS,confirmed merger,2021,275,29,78,https://www.businesswire.com/news/home/20210112005404/en/Alter-Domus-Tops-1-Trillion-in-Global-Assets-Under-Administration-with-Acquisition-of-Strata-Fund-Solutions-LLC
+IPS FUND SERVICES,ALTER DOMUS,confirmed merger,2020,13,5,71,https://www.privateequitywire.co.uk/alter-domus-acquires-ips-fund-services/
+SANNE,APEX,confirmed merger,2022,384,34,87,https://channeleye.media/apex-groups-transformative-acquisition-of-sanne-completes/
+MAINSTREAM,APEX,confirmed merger,2021,89,21,81,https://apexgroup.com/insights/apex-group-closes-acquisition-of-mainstream-group
+BROADSCOPE,APEX,confirmed merger,2019,139,18,67,https://bernews.com/2019/03/apex-acquires-broadscope-fund-administrators
+PINNACLE ADMINISTRATION,APEX,confirmed merger,2015,25,14,88,https://hedgeweek.com/news/apex-acquires-pinnacle-fund-administration
+DEUTSCHE BANK,APEX,confirmed merger,2018,40,14,34,https://www.privatebankerinternational.com/?p=57609
+DB,APEX,confirmed merger,2018,33,13,41,https://www.privatebankerinternational.com/?p=57609
+EQUINOXE,APEX,confirmed merger,2017,24,12,75,https://funds-europe.com/apex-acquires-private-equity-administrator/
+IPES,APEX,confirmed merger,2018,6,3,60,https://funds-europe.com/apex-acquires-private-equity-administrator/
+CUSTOM HOUSE,APEX,confirmed merger,2019,7,6,75,https://www.globalcustodian.com/?p=57788
+ATLANTIC,APEX,confirmed merger,2019,4,3,75,https://www.globalcustodian.com/?p=57788
+BEACON,APEX,confirmed merger,2019,1,1,25,https://www.globalcustodian.com/?p=57788
+BUTTERFIELD FULCRUM,MITSUBISHI FUND SERVICES,confirmed merger,2013,82,27,63,https://www.sec.gov/Archives/edgar/data/0000067088/000119312516648782/d140673d20f.htm
+BUTTERFIELD FULCRUM,MUFG,confirmed merger,2013,65,10,23,https://www.sec.gov/Archives/edgar/data/0000067088/000119312516648782/d140673d20f.htm
+BUTTERFIELD FULCRUM,MUFJ FUND SERVICES,confirmed merger,2013,2,1,2,https://www.sec.gov/Archives/edgar/data/0000067088/000119312516648782/d140673d20f.htm
+MERIDIAN FUND SERVICES,MUFG,confirmed merger,2014,31,13,48,https://royalgazette.com/?p=221866
+MERIDIAN FUND SERVICES,MITSUBISHI FUND SERVICES,confirmed merger,2014,12,8,30,https://royalgazette.com/?p=221866
+UBS,MUFG,confirmed merger,2015,125,27,69,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+CAPITAL ANALYTICS,MUFG,confirmed merger,2016,82,10,77,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+CAPITAL ANALYTICS,MITSUBISHI FUND SERVICES,confirmed merger,2016,1,1,8,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+MAITLAND,MUFG,confirmed merger,2019,56,22,79,https://hedgeweek.com/news/mufg-investor-services-acquires-select-divisions-maitlands-hedge-fund
+ADMIRAL ADMINISTRATION,MAITLAND,confirmed merger,,82,28,72,https://www.privateequitywire.co.uk/maitland-acquires-admiral-administration/
+WOODFIELD FUND ADMINISTRATION,ULTIMUS,confirmed merger,2018,72,23,88,https://mergr.com/transaction/ultimus-fund-solutions-acquires-woodfield-fund-administration
+LEVERPOINT,ULTIMUS,confirmed merger,2019,151,21,66,https://hedgeweek.com/news/ultimus-fund-solutions-acquires-leverpoint-management
+LEVERPOINT,ULTIMUS GROUP,confirmed merger,2019,31,2,6,https://hedgeweek.com/news/ultimus-fund-solutions-acquires-leverpoint-management
+GEMINI,ULTIMUS,confirmed merger,2019,28,12,63,https://www.privsource.com/acquisitions/deal/VnS3Rb
+FD FUND ADMINISTRATION,ULTIMUS,confirmed merger,2021,85,6,86,https://www.privsource.com/acquisitions/deal/VnS3Rb
+JD CLARK,UMB,confirmed merger,2009,124,31,91,https://mergr.com/transaction/umb-fund-services-acquires-j.d.-clark
+J.D. CLARK,UMB,confirmed merger,2009,74,21,81,https://mergr.com/transaction/umb-fund-services-acquires-j.d.-clark
+AIS FUND ADMINISTRATION,US BANK,confirmed merger,2012,54,19,90,https://businesswire.com/news/home/20121113007292/en/U.S.-Bancorp-Fund-Services-Acquires-AIS-Fund-Administration
+QUINTILLION,US BANK,confirmed merger,2013,54,13,93,https://ir.usbank.com/news-events/news/news-details/2013/U.S.-Bancorp-Fund-Services-LLC-Acquires-Quintillion-Limited-11-20-2013/default.aspx
+FLSV,SANNE,confirmed merger,2016,171,18,90,https://www.wealthbriefing.com/html/article.php?id=171189
+VENTURE BACK OFFICE,TMF,confirmed merger,2021,78,11,100,https://www.tmf-group.com/en/news-insights/press-releases/tmf-group-acquiring-venture-back-office/
+PARTNERSADMIN,TMF,confirmed merger,2023,108,11,73,https://mergr.com/transaction/tmf-group-acquires-partnersadmin
+PARTNERS ADMIN,TMF,confirmed merger,2023,13,2,100,https://mergr.com/transaction/tmf-group-acquires-partnersadmin
+CREDIT SUISSE,BNP PARIBAS,confirmed merger,2015,72,21,75,https://www.securitiesfinancetimes.com/securitieslendingnews/article.php?article_id=219926
+RBC,CACEIS,confirmed merger,2023,77,17,71,https://www.securitiesfinancetimes.com/securitieslendingnews/industryarticle.php?article_id=226368
+VMS,ADURO ADVISORS,confirmed merger,2022,88,12,52,https://allvuesystems.com/?p=10184
+ATLAS,ZEDRA FUND SERVICES,confirmed merger,,43,8,67,https://allvuesystems.com/?p=10184
+ATLAS,ZEDRA,confirmed merger,,1,1,8,https://allvuesystems.com/?p=10184
+STATE STREET,INTERNATIONAL FUND SERVICES,same company,,223,47,31,https://mergr.com/transaction/state-street-acquires-international-fund-services
+INTERNATIONAL FUND SERVICES,STATE STREET,same company,,142,44,32,https://mergr.com/transaction/state-street-acquires-international-fund-services
+IFS,STATE STREET,same company,,6,5,42,https://mergr.com/transaction/state-street-acquires-international-fund-services
+IFS,INTERNATIONAL FUND SERVICES,same company,,8,4,33,https://mergr.com/transaction/state-street-acquires-international-fund-services
+MITSUBISHI FUND SERVICES,MUFG,same company,,70,23,72,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+MUFG,MITSUBISHI FUND SERVICES,same company,,3,2,5,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+MITSUBISHI FUND SERVICES,MUFJ FUND SERVICES,same company,,10,2,6,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+MUFJ FUND SERVICES,MUFG,same company,,9,2,100,https://www.sec.gov/Archives/edgar/data/0000067088/000119312518216433/d528020d20f.htm
+SUDRANIA,FORMIDIUM,same company,,43,19,90,https://www.assetservicingtimes.com/assetservicesnews/article.php?article_id=13203
+SUNDRANIA FUND SERVICES,FORMIDIUM,same company,,4,2,67,https://www.assetservicingtimes.com/assetservicesnews/article.php?article_id=13203
+SUNDRANIA FUND SERVICES,SUDRANIA,same company,,1,1,33,
+DEUTSCHE BANK,DB,same company,,12,6,15,
+DB,DEUTSCHE BANK,same company,,4,3,9,
+NORTHERN TRUST,THE NORTHERN TRUST,same company,,16,5,9,
+THE NORTHERN TRUST,NORTHERN TRUST,same company,,8,6,30,
+SS&C,SS & C,same company,,3,3,100,
+GENII,GEN II,same company,,7,2,100,
+GEN2,GEN II,same company,,1,1,100,
+J.D. CLARK,JD CLARK,same company,,1,1,4,
+ORANGEFIELD-COLUMBUS,VISTRA,likely - look up,,45,21,88,
+COLUMBUS AVENUE CONSULTING,ORANGEFIELD-COLUMBUS,likely - look up,,20,12,67,
+STRAIT CAPITAL,APEX,likely - look up,,41,15,68,
+STRAIT CAPITAL,SANNE,likely - look up,,47,5,23,
+CACEIS,SS & C,likely - look up,,49,15,50,
+WELLS FARGO,COMPUTERSHARE,likely - look up,,93,11,21,
+SGGG FUND SERVICES,IQ-EQ,likely - look up,,22,11,100,
+CIM GLOBAL,SGGG FUND SERVICES,likely - look up,,15,7,88,
+GRAVITY FINANCIAL,SS & C,likely - look up,,18,12,100,
+HEDGEMETRIX,SS & C,likely - look up,,10,5,100,
+PRIME MANAGEMENT,SS & C,likely - look up,,27,9,90,
+LACROSSE GLOBAL FUND SERVICES,WELLS FARGO,likely - look up,,27,13,93,
+HORSESHOE,ARTEX,likely - look up,,68,10,83,
+IKONIC FUND SERVICES,HORSESHOE,likely - look up,,11,5,100,
+PEF SERVICES,CSC,likely - look up,,35,10,40,
+PEF SERVICES,CORPORATION SERVICE COMPANY,likely - look up,,15,5,20,
+VASTARDIS CAPITAL SERVICES,CONIFER,likely - look up,,66,10,67,
+PARTNERSHIP FINANCIAL CONSULTING,TRIDENT FUND SERVICES,likely - look up,,19,9,100,
+HEDGECOUNT,HC GLOBAL,likely - look up,,23,9,64,
+CIRCLE INVESTMENT SUPPORT SERVICES,BOLDER,likely - look up,,15,7,88,
+REAL ESTATE SYSTEM IMPLEMENTATION GROUP,EA RESIG,likely - look up,,99,6,86,
+WALKERS,INTERTRUST,likely - look up,,23,7,44,
+APPLEBY,ESTERA,likely - look up,,19,7,50,
+ESTERA,OCORIAN,likely - look up,,9,5,31,
+VITEOS FUND SERVICES,INTERTRUST,likely - look up,,20,5,50,
+BANK OF BERMUDA,HSBC,likely - look up,,7,5,71,
+TOWER FUND SERVICES,STP INVESTMENT SERVICES,likely - look up,,9,6,60,
+ALTERNATIVE INVESTMENT SERVICES,US BANK,likely - look up,,15,6,60,
